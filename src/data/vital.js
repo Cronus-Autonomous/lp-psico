@@ -153,6 +153,13 @@ export const BONUSES = [
     text: "Cada persona construye su identidad a partir de una historia que comenzó mucho antes de su nacimiento. La familia constituye uno de los primeros espacios de aprendizaje emocional, donde se transmiten valores, creencias, normas, formas de relacionarse y maneras de interpretar el mundo.",
     value: "Vale $42",
   },
+  {
+    img: `https://res.cloudinary.com/xiupvhfs/image/upload/v1795886255/Frequ%C3%AAncia_417_Hz__Transforma%C3%A7%C3%A3o_Emocional.png`,
+    alt: "Bono 5: Frecuencia Solfeggio 417 Hz",
+    title: "Frecuencia Solfeggio 417 Hz — Transformación y Renovación Emocional.",
+    text: "La frecuencia de 417 Hz se utiliza tradicionalmente en prácticas de meditación y terapia de sonido como apoyo para acompañar procesos de cambio, soltar experiencias del pasado y recuperar la sensación de equilibrio emocional.",
+    value: "Vale $16",
+  },
 ];
 
 export const PURCHASES = [
@@ -198,32 +205,46 @@ export const PURCHASES = [
   },
 ];
 
+
 export const FAQ = [
   {
-    q: "¿Cómo recibo el acceso al MiniApp?",
-    a: "Al instante. Apenas completás tu pago, recibís tus credenciales por correo electrónico para ingresar de inmediato desde cualquier celular, tablet o computadora.",
+    q: "¿Qué incluye exactamente esta colección?",
+    a: "Recibirás una colección digital de conocimiento psicoanalítico que incluye la guía de los 60 Mecanismos de Defensa, el Mapa de las 5 Heridas Emocionales y 5 bonos exclusivos para profundizar en el autoconocimiento, comprender patrones emocionales y explorar la relación entre las emociones y el comportamiento humano.",
   },
   {
-    q: "¿Necesito ser especialista para aplicarlo?",
-    a: "No. Cada ejercicio y actividad cuenta con instrucciones simples, objetivos claros e ilustraciones detalladas. Si sabés buscar en la plataforma, sabés aplicarlo al instante.",
+    q: "¿Qué aprenderé con los 60 Mecanismos de Defensa?",
+    a: "Descubrirás cómo funciona nuestra mente para protegernos de conflictos, emociones y experiencias difíciles. Conocerás diferentes mecanismos de defensa psicológicos, sus características y cómo pueden manifestarse en nuestros pensamientos, sentimientos y comportamientos cotidianos.",
   },
   {
-    q: "¿Sirve para atención individual y en grupo?",
-    a: "Sí. Encontrás material tanto para sesiones individuales como para dinámicas grupales, talleres o centros de día, pudiendo armar todo con el generador express.",
+    q: "¿Qué son las 5 Heridas Emocionales y cómo me ayudará el mapa?",
+    a: "Conocerás las cinco heridas emocionales: rechazo, abandono, humillación, traición e injusticia. El material te ayudará a comprender sus posibles manifestaciones, las máscaras emocionales asociadas y cómo ciertos patrones pueden influir en tus relaciones y en tu forma de actuar.",
   },
   {
-    q: "¿Cómo funciona el generador de sesión express y las colecciones?",
-    a: "Elegís el tiempo, la condición o el foco del paciente, y el MiniApp arma tu rutina automáticamente. Además, podés guardar y agrupar tus ejercicios favoritos en carpetas personalizadas estilo colecciones.",
+    q: "¿Qué incluyen los 5 bonos exclusivos?",
+    a: "Además de los dos materiales principales, recibirás 5 contenidos complementarios para ampliar tu conocimiento sobre las heridas emocionales, los mecanismos de defensa, los patrones psicológicos, las enfermedades emocionales y los síntomas psicosomáticos, además de una experiencia de frecuencias de Solfeggio para acompañar tus momentos de relajación y meditación.",
   },
   {
-    q: "¿En qué dispositivos puedo usarlo y se puede imprimir?",
-    a: "Podés usarlo en cualquier dispositivo con navegador web. Cada ficha cuenta con un botón dedicado para exportar en PDF e imprimir en formato A4 de forma limpia y profesional.",
+    q: "¿Necesito tener conocimientos de psicología para aprovechar el material?",
+    a: "No. Los contenidos están pensados para que puedas explorar y comprender los conceptos de manera accesible, incluso si estás comenzando a estudiar psicología emocional y autoconocimiento. También pueden servir como material complementario para quienes ya tienen interés o formación en el área.",
   },
   {
-    q: "¿Y si el MiniApp no cumple mis expectativas?",
-    a: "Tenés 7 días de garantía incondicional. Si no te sirve o no se adapta a tu trabajo, te devolvemos el 100% de tu dinero sin preguntas.",
+    q: "¿Los materiales son digitales? ¿Cómo puedo acceder a ellos?",
+    a: "Sí. Toda la colección es digital. Después de confirmar tu compra, recibirás las instrucciones de acceso para consultar tus materiales desde tu celular, tablet o computadora, sin necesidad de esperar ningún envío físico.",
+  },
+  {
+    q: "¿Puedo consultar los materiales cuando quiera?",
+    a: "¡Sí! Una vez que recibas tu colección, podrás consultar los archivos digitales cuando quieras, volver a los temas que más te interesen y avanzar a tu propio ritmo.",
+  },
+  {
+    q: "¿Este material sustituye una terapia o formación profesional?",
+    a: "No. Es una colección educativa e informativa para profundizar en el conocimiento psicológico y el autoconocimiento. No sustituye un proceso terapéutico, un diagnóstico profesional ni una formación académica especializada.",
+  },
+  {
+    q: "¿Qué pasa si compro y no estoy satisfecho?",
+    a: "Tu compra está protegida por una garantía de 7 días. Si después de acceder al material consideras que no es lo que esperabas, puedes solicitar el reembolso dentro del plazo de garantía, de acuerdo con las condiciones de compra.",
   },
 ];
+
 
 export const ROWS = [
   {

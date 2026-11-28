@@ -15,6 +15,10 @@ const PLAN_FEATURES = [
     desc: "Recursos complementarios para profundizar tus investigaciones y sesiones.",
   },
   {
+    title: "1 Frecuencia Solfeggio 417 Hz",
+    desc: "Transformación y Renovación Emocional.",
+  },
+  {
     title: "Más de 280 ilustraciones",
     desc: "Contenido visual, organizado y listo para consultar e imprimir.",
   },
@@ -68,7 +72,7 @@ export default function Offer() {
             </span>
 
             <div className="offer-price">
-              <span>US$</span> 9
+              <span>US$</span> 11
             </div>
 
             <span className="offer-price-caption">
@@ -150,7 +154,7 @@ export default function Offer() {
           <span>✦</span>
           <p>
             Una colección completa de herramientas clínicas,
-            disponible por <strong>US$ 9.</strong>
+            disponible por <strong>US$ 11.</strong>
           </p>
           <span>✦</span>
         </div>

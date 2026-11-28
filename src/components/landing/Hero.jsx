@@ -31,6 +31,7 @@ export default function Hero() {
           <div className="hero-benefits">
             <span>✓ 2 guías clínicas especializadas</span>
             <span>✓ 4 bonos exclusivos incluidos</span>
+            <span>✓ 1 Frecuencia Solfeggio 417 Hz</span>
             <span>✓ Acceso digital inmediato</span>
           </div>
 
@@ -40,7 +41,7 @@ export default function Hero() {
               COLECCIÓN COMPLETA POR SOLO
             </span>
 
-            <strong>US$ 9</strong>
+            <strong>US$ 11</strong>
 
             <span className="hero-price-detail">
               Pago único · Sin suscripciones

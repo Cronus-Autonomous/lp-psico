@@ -15,7 +15,7 @@ export default function Bonuses() {
           </span>
 
           <h2 className="sec-title">
-            Y además, recibirás 4 bonos exclusivos
+            Y además, recibirás 5 bonos exclusivos
           </h2>
 
           <p className="sec-sub">
@@ -35,7 +35,7 @@ export default function Bonuses() {
 
           <div>
             <strong>
-              4 MATERIALES COMPLEMENTARIOS
+              5 MATERIALES COMPLEMENTARIOS
             </strong>
 
             <p>
@@ -109,7 +109,7 @@ export default function Bonuses() {
 
           <p>
             Recibes los 2 materiales principales
-            <strong> + 4 bonos exclusivos </strong>
+            <strong> + 5 bonos exclusivos </strong>
             en una sola colección.
           </p>
 
