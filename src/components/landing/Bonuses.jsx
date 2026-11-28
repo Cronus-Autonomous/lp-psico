@@ -21,7 +21,7 @@ export default function Bonuses() {
           <p className="sec-sub">
             Tu colección ya incluye dos herramientas clínicas
             completas. Y para llevar tu práctica aún más lejos,
-            también recibirás estos 4 recursos complementarios
+            también recibirás estos 5 recursos complementarios
             sin costo adicional.
           </p>
 
