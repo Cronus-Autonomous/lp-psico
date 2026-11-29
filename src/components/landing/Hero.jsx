@@ -49,9 +49,15 @@ export default function Hero() {
           </div>
 
           {/* CTA */}
-          <CtaButton sub="Acceso inmediato · Garantía de 7 días">
+          
+          <CtaButton
+            sub="Acceso inmediato · Garantía de 7 días"
+            trackingId="hero_cta"
+            trackingSection="hero"
+          >
             QUIERO MI COLECCIÓN AHORA
           </CtaButton>
+
 
           <p className="hero-security">
             🔒 Pago seguro · Garantía de 7 días
