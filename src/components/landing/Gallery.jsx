@@ -21,7 +21,7 @@ export default function Gallery() {
   };
 
   return (
-    <section className="product-gallery">
+    <section className="product-gallery" data-track-section="product-gallery">
       <div className="wrap">
 
         <div className="product-gallery-heading">

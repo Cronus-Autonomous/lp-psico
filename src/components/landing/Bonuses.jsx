@@ -4,7 +4,7 @@ import { BONUSES } from "@/data/vital";
 
 export default function Bonuses() {
   return (
-    <section className="bonuses-section">
+    <section className="bonuses-section" data-track-section="bonuses-section">
       <div className="wrap">
 
         {/* CABEÇALHO */}

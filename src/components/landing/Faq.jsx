@@ -1,6 +1,7 @@
 
 import { FAQ } from "@/data/vital";
 import { useState } from "react";
+import CtaButton from "./CtaButton";
 
 export default function Faq() {
   const [openIndex, setOpenIndex] = useState(0);
@@ -10,7 +11,7 @@ export default function Faq() {
   };
 
   return (
-    <section id="faq" className="faq-section faq-v2">
+    <section id="faq" className="faq-section faq-v2" data-track-section="faq">
       <div className="wrap faq-container">
 
         <div className="faq-header">
@@ -83,13 +84,12 @@ export default function Faq() {
             y recibe los 4 bonos exclusivos.
           </p>
 
-          <a href="#comprar" className="faq-cta">
-            QUIERO MI COLECCIÓN
-            <span> → </span>
-          </a>
+          <CtaButton sub="Pago único ">
+              QUIERO MI COLECCIÓN
+            </CtaButton>
 
           <span className="faq-bottom-note">
-            Acceso inmediato · Pago único · Garantía de 7 días
+            Acceso inmediato · Garantía de 7 días
           </span>
         </div>
 

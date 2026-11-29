@@ -26,7 +26,7 @@ const PLAN_FEATURES = [
 
 export default function Offer() {
   return (
-    <section id="comprar" className="offer-v2">
+    <section id="comprar" className="offer-v2" data-track-section="offer-v2">
       <div className="wrap">
 
         {/* INTRODUCCIÓN */}

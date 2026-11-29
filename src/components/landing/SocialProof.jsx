@@ -182,7 +182,7 @@ export default function SocialProof() {
   const duplicatedItems = [...ITEMS];
 
   return (
-    <section className="social-proof">
+    <section className="social-proof" data-track-section="social-proof">
       <div className="sp-heading">
         <h2>
           Mira lo que dicen sobre nuestros materiales.

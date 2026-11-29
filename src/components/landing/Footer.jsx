@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer>
+    <footer data-track-section="footer">
       COLECCIÓN CLÍNICA - Mapa de Las 5 Heridas Emocionales y 60 Mecanismos De Defensa
       <br />
       Material profesional para psicólogos, psicoanalistas y entusiastas de la salud mental.

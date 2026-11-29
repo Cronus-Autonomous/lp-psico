@@ -3,7 +3,7 @@ import CtaButton from "./CtaButton";
 
 export default function Hero() {
   return (
-    <header className="hero">
+    <header className="hero" data-track-section="hero">
       <div className="wrap hero-grid">
 
         {/* TEXTO PRINCIPAL */}
